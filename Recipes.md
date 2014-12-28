@@ -22,24 +22,37 @@
 #### Backpack Tank
 ![](http://i.imgur.com/d5curQg.jpg)
 ***
-##Backpacks
+## Backpacks
 #### Standard
 ![](http://i.imgur.com/cYDeHEc.jpg)
+### Colored Backpacks
+#### White
+#### Orange
+#### Magenta
+#### Light Blue
+#### Yellow
+#### Lime
+#### Pink
+#### Gray
+#### Light Gray
+#### Cyan
+#### Purple
+#### Blue
+#### Brown
+#### Green
+#### Red
+#### Black
 
+### Animal
 #### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
-#### Cow
+#### Horse
+#### Wolf
+#### Chicken
+#### Pig
+#### Sheep
+#### Squid
 
+### Mob
+#### Zombie
+#### Skelleton
+#### Creeper
