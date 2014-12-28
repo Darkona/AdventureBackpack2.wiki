@@ -1,6 +1,8 @@
 All backpacks start as a Standrad Backpack. Then you can use the Standard Backpack to make a different one.
 The recipes can be seen in game using NEI or another recipe visualizing mod.
 
+When you craft a Standard Backpack into another one, you will lose whatever the backpack contained, so better empty it out first.
+
 When you craft a Dragon Backpack you get your Dragon Egg back.
 
 Some backpacks are not craftable:
