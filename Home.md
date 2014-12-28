@@ -4,7 +4,7 @@
 
 ***
 
-Adventure Backpack adds 70 different backpacks to Minecraft. They store items and fluids, are inmune to lava and fire, and keep their inventory when dropped. Also they place themselves as a block when the player dies to prevent losing the items inside.
+Adventure Backpack adds over 70 different backpacks to Minecraft. They store items and fluids, are inmune to lava and fire, and keep their inventory when dropped. Also they place themselves as a block when the player dies to prevent losing the items inside.
 
 ## [DOWNLOADS](http://www.curse.com/mc-mods/minecraft/225063-adventure-backpack)
 
