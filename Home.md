@@ -20,7 +20,7 @@ Here you can put items inside the backpack, craft, select the rotation tools and
 **Tanks**: All backpacks have two tanks that store fluids. The fluid name and amount will show in the GUI, as well as a graphical representation of the tanks, with the color of the fluid in each tank. You can fill or drain the tanks using the special "bucket" slots. They accept any kind of fluid container registered as such, like IndustrialCraft cells or Forestry wax thingies. The fluid in the tanks will also render on the outside the backpack.  
 When placed on the ground, backpacks will emit light if the fluid in any tank emits light, for example lava.
 
-**Tool Slots**: All backpacks have two special green Tool Slots. Only tools can be put in such slots, not weapons. Tools in these slots will also render on the outside of the backpack when it is being worn. When you have tools in these slots, you can switch the tool in your hand with the tools inside your backpack, by sneaking and scrolling the mouse wheel. For example, if you have a shovel and an axe in the backpack and a pickaxe in your hand, sneaking and scrolling the mouse wheel will put the shovel in your hand and the pickaxe in the backpack.
+**Tool Slots and Switching**: All backpacks have two special green Tool Slots. Only tools can be put in such slots, not weapons. Tools in these slots will also render on the outside of the backpack when it is being worn. When you have tools in these slots, you can switch the tool in your hand with the tools inside your backpack, by sneaking and scrolling the mouse wheel. For example, if you have a shovel and an axe in the backpack and a pickaxe in your hand, sneaking and scrolling the mouse wheel will put the shovel in your hand and the pickaxe in the backpack. You need three tools to use the switching effectively.
 
 ### Backpack Abilities
 
@@ -42,8 +42,8 @@ These boots are made for jumping, and that's just what they'll do. Using the pow
 ### The Hose
 
 The Hose is a special tool that let's you connect the backpack tanks to the world and the player. It has three modes of operation, that can be switched by sneaking and scrolling the mouse wheel.
-* **Suck Mode**: Will suck fluids from the world and place 1000mb (milibuckets), or a bucket, of it inside the selected backpack tank.
-* **Spill Mode**: If the fluid can be placed on the world, it will drain 1000mb(milibuckes), or a bucket, from the selected tank and place it on the world.
+* **Suck Mode**: Will suck fluids from the world and place 1000mb (milibuckets), or a bucket, of it inside the selected backpack tank. If you right click a valid tank (Buildcraft Tanks, for example), it will drain that tank.
+* **Spill Mode**: If the fluid can be placed on the world, it will drain 1000mb(milibuckes), or a bucket, from the selected tank and place it on the world. If you rightclick a valid tank, it will fill that tank.
 * **Drink Mode**: If the selected tank contains a drinkable fluid, it will drain 1000mb(milibuckets) worth of it and let the player drink it, to various interesting effects.
 To change the tank the hose is bound to, just press the "Select Hose Tank Key", by default it is the 'N' Key.
 
