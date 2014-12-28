@@ -48,6 +48,6 @@ These boots are made for jumping, and that's just what they'll do. Using the pow
 The Hose is a special tool that let's you connect the backpack tanks to the world and the player. It has three modes of operation, that can be switched by sneaking and scrolling the mouse wheel.
 * **Suck Mode**: Will suck fluids from the world and place 1000mb (milibuckets), or a bucket, of it inside the selected backpack tank. If you right click a valid tank (Buildcraft Tanks, for example), it will drain that tank.
 * **Spill Mode**: If the fluid can be placed on the world, it will drain 1000mb(milibuckes), or a bucket, from the selected tank and place it on the world. If you rightclick a valid tank, it will fill that tank.
-* **Drink Mode**: If the selected tank contains a drinkable fluid, it will drain 1000mb(milibuckets) worth of it and let the player drink it, to various interesting effects.
+* **Drink Mode**: If the selected tank contains a drinkable fluid, it will drain 1000mb(milibuckets) worth of it and let the player drink it, to various interesting effects.  
 To change the tank the hose is bound to, just press the "Select Hose Tank Key", by default it is the 'N' Key.
 
