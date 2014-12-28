@@ -43,7 +43,7 @@
 #### Red
 #### Black
 
-### Animal
+### Passive
 #### Cow
 #### Horse
 #### Wolf
@@ -51,8 +51,58 @@
 #### Pig
 #### Sheep
 #### Squid
+#### Ocelot
+#### Mooshroom
 
-### Mob
+### Enemies
 #### Zombie
 #### Skelleton
+#### Spider
 #### Creeper
+#### Enderman
+#### Slime
+#### Silverfish
+#### Pigman
+#### Ghast
+#### MagmaCube
+#### Blaze
+#### Wither Skelleton
+#### Wither
+#### Dragon
+
+### Dimensions
+#### Overworld
+#### Nether
+#### End
+
+### Materials
+#### Iron
+#### Gold
+#### Lapis
+#### Emerald
+#### Diamond
+#### Snow
+#### Sandstone
+#### Leather
+#### Redstone
+#### Glowstone
+#### Coal
+#### Obsidian
+#### Quartz
+
+### Vegetal/Fungi
+#### Cactus
+#### Pumpkin
+#### Melon
+#### Carrot
+#### Sunflower
+#### Red Mushroom
+#### Brown Mushroom
+#### Haybale
+
+###Others
+#### Bookshelf
+#### Cookie
+#### Cake
+#### Rainbow
+#### Chest
