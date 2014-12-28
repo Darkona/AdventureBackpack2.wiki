@@ -25,7 +25,7 @@ When placed on the ground, backpacks will emit light if the fluid in any tank em
 ### Backpack Abilities
 
 Certain backpacks have special abilities that can be either passive or triggered. Some backpacks execute their abilities only when placed as a block, while others do so while being worn.
-For an in-depth explanation of each backpack's ability, go here.
+For an in-depth explanation of each backpack's ability, [go here](https://github.com/Darkona/AdventureBackpack2/wiki/Backpack-Abilities).
 
 ### Machete
 
