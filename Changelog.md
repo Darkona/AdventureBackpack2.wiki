@@ -1,3 +1,11 @@
+### **Beta 0.7.4**
+
+Fixes server crash about "RenderPlayer" silliness.  
+New Ability for the Slime backpack: besides the current noise when sprinting, the Slime backpack now makes you all slippery. Also when at night in a Full Moon you'll move faster.  
+Fixed recipe colored wool usage.  
+Fixed crash when using Bibliocraft armor stands (might fix other things too).
+
+
 ### **BETA 0.7.3**
 Fixed the hose dupe bug from 0.7.2. 
 Made the Rainbow backpack 85% less annoying.  
