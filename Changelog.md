@@ -15,7 +15,7 @@ Started integration with Baubles. You can now wear the backpack in the amulet sl
 
 ### **BETA 0.7.2 THE MERRY CHRISTMAS UPDATE**
 
-Closed Issue #19 - Fixed the bucket exchange in the Gui
+Closed Issue #19 - Fixed the bucket exchange in the Gui.  
 Closed Issue #10 - Backpacks will place on death up to 12 blocks away and 7 blocks below or above the point where you die.  
 Fixed a big number of other bugs.  
 Added a Christmas surprise. And other surprises in the future part of the surprising secret surprise feature. Surprise.  
