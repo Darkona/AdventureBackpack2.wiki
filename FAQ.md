@@ -16,7 +16,7 @@ At the handy dandy Github's [Issue Tracker](https://github.com/Darkona/Adventure
 
 #### 4. I'm a mod developer. Can I use your code for stuff?  
   
-The license allows it, but only what is inside of the package darkona.adventurebackpack. Baubles.api has its own license, as well as copy.betterstorage and codechicken.lib, but apparently think those are open source too, just check it out first.
+The license allows it, but only what is inside of the package darkona.adventurebackpack. Baubles.api has its own license, as well as copy.betterstorage and codechicken.lib, but apparently those are open source too, just check it out first.
   
 The code has been comented and documented as best as has been possible with my rythm of coding, but it should be helpful. If you have inquiries you can just ask.  
 The author learned a lot from other people's code and tutorials, so the least he can do is let others learn from his code.  
