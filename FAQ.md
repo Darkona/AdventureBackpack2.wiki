@@ -18,7 +18,7 @@ At the handy dandy Github's [Issue Tracker](https://github.com/Darkona/Adventure
   
 The license allows it, but only what is inside of the package darkona.adventurebackpack. Baubles.api has its own license, as well as copy.betterstorage and codechicken.lib, but apparently those are open source too, just check it out first.
   
-The code has been comented and documented as best as has been possible with my rythm of coding, but it should be helpful. If you have inquiries you can just ask.  
+The code has been comented and documented as best as has been possible with the author's pace of coding, but it should be helpful. If you have inquiries you can just ask.  
 The author learned a lot from other people's code and tutorials, so the least he can do is let others learn from his code.  
 The usual treatment is: try not to just copypaste stuff but instead figure out how it's done so you can implement your own solution. Good luck with whatever you're doing with it anyway.  
 
