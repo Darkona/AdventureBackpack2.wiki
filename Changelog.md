@@ -1,5 +1,5 @@
 
-### **Beta-0.7.5**
+### **Beta 0.7.5**
 
 Added CopterPack (Experimental, and only available when using Buildcraft):  
 
