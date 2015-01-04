@@ -26,7 +26,7 @@ The usual treatment is: try not to just copypaste stuff but instead figure out h
 Your MOM stinks.  
 
 #### 6. Why is it so buggy, then?  
-Because making a mod is not an exact science, and software development is a long road full of bugs to an unattainable perfection.  
+Because making a mod is not an exact science, and software development is a long road full of bugs to an unobtainable, yet attractive perfection.  
   
 #### 7. Can I help out with making it better?  
 Yes, of course you can. You can fork the repository and submit pull requests for fixing bugs, adding new enhancements or features. 
