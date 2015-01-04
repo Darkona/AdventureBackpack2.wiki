@@ -1,3 +1,22 @@
+
+### **Beta-0.7.5**
+
+Added CopterPack (Experimental, and only available when using Buildcraft):  
+
+* Rightclick it, load with either fuel or oil from Buildcraft, put it on your chest armor slot.
+* Shift+[Open Backpack Inventory] Key (Default 'B') to turn the CopterPack on/off 
+* [Open Backpack Inventory] Key (Default 'B') to switch between normal operation and hover mode once it's turned on.
+* Open to discussion/improvement.
+
+Fixes Issue #31 - Server crash when crafting hose.
+
+Fixes some other minor bugs.
+
+Creates other bugs.
+
+Electric Backpack has a new skin.
+
+
 ### **Beta 0.7.4**
 
 Fixes server crash about "RenderPlayer" silliness.  
