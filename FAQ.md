@@ -9,7 +9,7 @@ Check the following:
 * Have you tried turning it off and on again?(Seriously, try removing the mod first, and then re-adding it, to make sure it is actually Adventure Backpack causing the error.)  
   
 If the answer for ALL of those is "yes", then do the following:  
-* If you got the mod as part of a mod pack, ask in the mod pack's official wevsite/forum thread/whatever what's up with that. It might be another mod conflicting.  
+* If you got the mod as part of a mod pack, ask in the mod pack's official website/blog/forum thread/whatever what's up with that. It might be another mod conflicting.  
 * If you got the mod by yourself, go to the [Issue Tracker](https://github.com/Darkona/AdventureBackpack2/issues), and create a new issue. Please include a crash report (prefferably at pastebin.com, as it helps readability), or it won't be of any use at all. 
 * Wait patiently for an answer. It doesn't usually take long to get noticed, acknowledged and answered, but fixes take time.
   
