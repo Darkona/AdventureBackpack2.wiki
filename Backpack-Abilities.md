@@ -33,7 +33,7 @@ The Ocelot Backpack will scare Creepers away from the wearer. Don't get too clos
 
 ### Cow Backpack
 **Ability triggered when worn**  
-The Cow Backpack will eat wheat from the inventory, up to 16 units, and start creating milk inside the tanks. It will attempt to fill first the left tank, and then the right tank, for 1000mb(milibuckets), or one bucket. After it's done creating milk, it will eat wheat again and repeat the process until the inventory is out of wheat, or the tanks are full of milk or unable to be filled by having any other fluid stored in them. If it runs out of wheta, it will remember how much it has eaten, so each 16 wheat will always be one bucket of milk.
+The Cow Backpack will eat wheat from the inventory, up to 16 units, and start creating milk inside the tanks. It will attempt to fill first the left tank, and then the right tank, for 1000mb(milibuckets), or one bucket. After it's done creating milk, it will eat wheat again and repeat the process until the inventory is out of wheat, or the tanks are full of milk or unable to be filled by having any other fluid stored in them. If it runs out of wheat, it will remember how much it has eaten, so each 16 wheat will always be one bucket of milk.
 
 ### Redstone Backpack
 **Ability triggered when placed**  
@@ -41,7 +41,7 @@ Wherever you place a Redstone Backpack, it will behave like a regular Redstone B
 
 ### Glowstone Backpack
 **Ability triggered when placed**  
-Wherever you place a Glowstone Backpack, it will illuminate the area by emitting a level 15 light source.
+Wherever you place a Glowstone Backpack, it will illuminate the area by emitting a level 15 light.
 
 ### Bat Backpack
 **Ability triggered when worn**  
@@ -65,7 +65,7 @@ The Pig Backpack will oink while you're wearing it, randomly. You will never fee
 
 ### Pigman Backpack
 **Ability triggered when worn**  
-The Pigman Backpack makes it easier to survive in the Nether by giving you the Fire Resistance Potion effect.
+The Pigman Backpack makes it easier to survive in the Nether by giving you the Fire Resistance potion effect.
 
 ### Dragon Backpack
 **Ability triggered when worn**  
@@ -85,4 +85,6 @@ If you are wearing a Creeper Backpack and want to give a friend a good scare, ju
 
 ### Slime Backpack
 **Ability triggered when worn**  
-When you are wearing the Slime Backpack, whenever you're sprinting slime particles will come at your feet, and your walking will sound slimy. Gross.
+When you are wearing the Slime Backpack, whenever you're sprinting slime particles will come at your feet, and your walking will sound slimy. Gross.  
+Additionaly, walking will be slippery, like if you were on ice.  
+At full moon nights, you get a bonus in speed.
