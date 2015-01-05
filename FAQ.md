@@ -1,5 +1,18 @@
 #Frequently Asked Questions
 
+#### 0. I had a crash/error/something bad happened! What do?  
+  
+Check the following:  
+* Are you using the latest version of the mod?(It's clearly displayed on the OP at the [forum thread](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2252109-wip-adventure-backpack-mod-beta-0-7-5-updated))  
+* Are you using the version of Forge that the mod is built upon?(10.13.2.1230)  
+* Are you actually in the version of Minecraft the mod is built for?(1.7.10)  
+* Have you tried turning it off and on again?(Seriously, try removing the mod first, and then re-adding it, to make sure it is actually Adventure Backpack causing the error.)  
+  
+If the answer for ALL of those is "yes", then do the following:  
+* If you got the mod as part of a mod pack, ask in the mod pack's official wevsite/forum thread/whatever what's up with that. It might be another mod conflicting.  
+* If you got the mod by yourself, go to the [Issue Tracker](https://github.com/Darkona/AdventureBackpack2/issues), and create a new issue. Please include a crash report (prefferably at pastebin.com, as it helps readability), or it won't be of any use at all. 
+* Wait patiently for an answer. It doesn't usually take long to get noticed, acknowledged and answered, but fixes take time.
+  
 #### 1. Can I add this to my Mod-Pack?  
   
 Yes, yes you can. The license allows it. 
