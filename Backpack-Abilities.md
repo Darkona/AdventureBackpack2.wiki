@@ -1,6 +1,6 @@
 ### Colored Backpacks
 
-Colored Backpacks (Red, Blue, Gree, Yellow, Orange, Purple, etc) do not and will not have special abilities. They're meant to be decorative and/or collectible. 
+Colored Backpacks (Red, Blue, Green, Yellow, Orange, Purple, etc) do not and will not have special abilities. They're meant to be decorative and/or collectible. 
 
 ### Other Backpacks
 
