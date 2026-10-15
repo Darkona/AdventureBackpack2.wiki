@@ -8,11 +8,11 @@ A block with a fuel tank. It fills the Flamethrower Pack, the Copter Pack and th
 | Obtained by | Crafting |
 | Config section | `fuelstation`, `enabled.fuelStation`, `fuels`, `recipes.fuelstation` |
 
-> Screenshot: a Fuel Station placed next to a Motorized Inflatable Boat on the shore. File: images/fuelstation-1.png
+![A Fuel Station on the shore next to a Motorized Inflatable Boat](images/fuelstation-1.png)
 
 ## Crafting
 
-> Screenshot: the crafting table with the Fuel Station recipe. File: images/fuelstation-2.png
+![Fuel Station recipe](images/fuelstation-2.png)
 
 It is made of iron ingots, glass panes, a Hose Nozzle and a Backpack Tank. With a mod that brings metal plates, such as steel, there is an extra recipe with plates in place of the iron ingots. See [Compatibility](Compatibility#rubber-electric-motors-and-metal-plates).
 
@@ -28,7 +28,7 @@ There are three ways to fill it:
 
 A redstone comparator next to the station reads how full the tank is, from 0 to 15.
 
-> Screenshot: the Fuel Station window with the tank half full, a bucket in the input slot, and a Flamethrower Pack in the pack slot. File: images/fuelstation-3.png
+![Fuel Station window with the tank half full of lava, a filled bucket and a Flamethrower Pack](images/fuelstation-3.png)
 
 If you break the station, its slots drop and the block keeps its fuel: the item you get shows how much in its tooltip, and the fuel is there again when you place it. A creative player breaking it gets the slots back and not the block.
 
@@ -44,7 +44,7 @@ Every transfer moves all that fits, at once.
 
 You get a message in chat with how much moved. The message says so when the station is empty, or when the pack or the boat is full or holds another fuel. A pack or boat that holds one fuel takes only that fuel.
 
-> Screenshot: a player on the Motorized Inflatable Boat next to the Fuel Station, with the chat message of the fuel moved. File: images/fuelstation-4.png
+![A player on the Motorized Inflatable Boat next to the Fuel Station, with the chat message of the fuel moved and the boat tank in the corner](images/fuelstation-4.png)
 
 The fuels burn at different rates; a Fuel Station does not change that. The rates are in [Fluids and Hose](Fluids-and-Hose#fuels).
 

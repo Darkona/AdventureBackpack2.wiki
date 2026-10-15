@@ -10,7 +10,7 @@ The smaller items of the mod: boots, a machete, a hat, the campfire and sleeping
 | Obtained by | Crafting |
 | Config section | `pistonboots`, `enabled.pistonBoots` |
 
-> Screenshot: the crafting table with the Piston Boots recipe. File: images/gear-1.png
+![Piston Boots recipe](images/gear-1.png)
 
 Wearing them you:
 
@@ -31,7 +31,7 @@ The step height, the speed, the fall distance and when the boots step up are in 
 | Obtained by | Crafting |
 | Config section | none |
 
-> Screenshot: the crafting table with the Machete Handle recipe, then the Machete recipe. File: images/gear-2.png
+![Machete Handle and Machete recipes](images/gear-2.png)
 
 The machete is made of two iron ingots and a Machete Handle, and the handle has its own recipe.
 
@@ -45,7 +45,7 @@ It cuts through plants fast: leaves, grass, flowers, cobwebs, pumpkins, melons, 
 | Obtained by | Crafting |
 | Config section | none |
 
-> Screenshot: the crafting table with the Adventurer's Fedora recipe. File: images/gear-3.png
+![Adventurer's Fedora recipe](images/gear-3.png)
 
 A hat. It gives 2 armor points, the same as an iron helmet, and has no other effect.
 
@@ -57,7 +57,7 @@ A hat. It gives 2 armor points, the same as an iron helmet, and has no other eff
 | Obtained by | Campfire: crafting. Sleeping Bag: crafting |
 | Config section | `enabled.sleepingBag`, `sleepingbag`, `enabled.campfire`, `campfire.cooking` |
 
-> Screenshot: the crafting table with the Campfire recipe, then the Sleeping Bag recipe. File: images/gear-4.png
+![Campfire and Sleeping Bag recipes](images/gear-4.png)
 
 ### Making a camp
 
@@ -71,9 +71,9 @@ Then:
 1.  Place a Campfire within 8 blocks of the bag.
 2.  Right click the bag to sleep.
 
-> Screenshot: a placed backpack with the sleeping bag unrolled and a campfire next to it, at night. File: images/gear-5.png
+![A placed backpack with the sleeping bag unrolled and a campfire next to it, at night](images/gear-5.png)
 
-> Screenshot: a Sleeping Bag laid on the ground with no backpack, next to a campfire. File: images/gear-6.png
+![A Sleeping Bag laid on the ground with no backpack, next to a campfire](images/gear-6.png)
 
 After you wake up in a bag, if you die you respawn at the campfire you slept next to. If there is no campfire, you respawn at the bag, as with a bed. If you sleep in a normal bed, the usual bed rules come back.
 
@@ -85,7 +85,7 @@ The Sleeping Bag item is also one of the parts of the Standard backpack recipe.
 
 Right click the campfire with raw food in your hand and the food goes on the fire. It cooks in ten seconds, one item after another, and the result comes into your inventory if you stand within 4 blocks. If you are farther away, it pops out on top of the fire. The campfire takes up to 8 items of one kind at a time. The rest stays in your hand. It cooks what a furnace cooks into food: raw meat, fish and potatoes. Other recipes, like ores, are off by default.
 
-> Screenshot: a campfire with smoke rising and a player holding raw porkchop in front of it. File: images/gear-7.png
+![A campfire cooking beef, with smoke rising, and a player holding raw porkchop](images/gear-7.png)
 
 If the fire is full or busy with another item, you get a chat message. If you break the campfire, the raw items on it drop. The campfire does not need fuel.
 
@@ -101,9 +101,9 @@ The time, the number of items, the range and whether it cooks more than food are
 
 The Inflatable Boat is built from parts, and the parts have their own recipes: Inflatable Chambers, a Hose Nozzle as the valve, and string. The Motorized one adds an outboard engine and Hydro Blades.
 
-> Screenshot: the crafting table with the Inflatable Chamber recipe and the Inflatable Boat recipe, side by side. File: images/gear-8.png
+![Inflatable Chamber and Inflatable Boat recipes](images/gear-8.png)
 
-> Screenshot: the crafting table with the Hydro Blades recipe and the Motorized Inflatable Boat recipe, side by side. File: images/gear-9.png
+![Hydro Blades and Motorized Inflatable Boat recipes](images/gear-9.png)
 
 With only vanilla items, a chamber is made of leather and a slimeball, and the motor is a piston and a furnace. If another mod brings rubber or an electric motor, there are more recipes:
 
@@ -118,7 +118,7 @@ Right click on water to put a boat down. Its top speed is the same as the vanill
 
 The Motorized Inflatable Boat has an outboard motor that burns fuel and makes it faster. Without fuel, or with the motor off, it moves like the plain boat.
 
-> Screenshot: a player riding the Motorized Inflatable Boat on a lake, smoke behind the motor and the fuel tank in the overlay. File: images/gear-10.png
+![A player riding the Motorized Inflatable Boat with the motor running and the fuel tank in the corner](images/gear-10.png)
 
 | | Plain boat | Motor on |
 |---|---|---|
@@ -159,7 +159,7 @@ The motor stops by itself:
 
 The fuel goes with the item when you pick the boat up, and is in the tank again when you put the boat down.
 
-> Screenshot: Options > Controls with the Boat Motor On/Off key bound, and the boat on the water with the smoke behind the motor running. File: images/gear-11.png
+![Options > Controls with the Boat Motor On/Off key bound to M](images/gear-11.png)
 
 The speed, the acceleration, the fuel per tick, the tank size, the mode and the sound are in [Configuration](Configuration#boat-motor-inflatableboatmotor).
 
