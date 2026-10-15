@@ -1,131 +1,74 @@
-### **Beta 0.8**
+# Changelog
 
-Backpacks no longer use the chestplate slot. Now to equip or unequip them you must use the new buttons in the GUI. 
+## 1.0.0 (2026-10-15)
 
-Added the Campfire block. It is a spawn point marker. Works in tandem with sleeping bags (but not regular beds). To use, simply place near (8 blocks) from your backpack, sleep in the sleeping bag. Wake up, take your backpack, leave and die. You will respawn at the campfire.
+For Minecraft 1.7.10 with Forge.
 
-Completely integrated the CopterPack. Only available when Buildcraft is installed. It can use Buildcraft, Forestry and MFR fuels:
+This is a review of the whole mod: a new weapon, new compatibilities, a config file that covers everything, flying that costs, and a long list of crashes, lost items and display problems fixed. Numbers in brackets are issues in the GitHub repository.
 
-- Sneak + N (Or the hose switch button) to turn on/off. N to switch between Hover and normal modes.
+### New
 
-Added the Steam Jetpack. Only available when Railcraft is installed. You can load water with buckets or by standing in water pools. Add coal. Be careful.
+*   **Clockwork Crossbow.** A repeating crossbow with a magazine of six bolts, loaded from Bolt Cartridges. There are four elemental cartridges: Blazing, Freezing, Poison and Stunning. See [Crossbow](Crossbow).
+*   **Baubles and Baubles Expanded.** The Adventure Backpack goes in a bauble slot: the belt with Baubles, a new Back slot with Baubles Expanded. See [Compatibility](Compatibility).
+*   **Grave mods.** With OpenBlocks or GraveStone, the backpack, copter pack or jetpack you wear goes into your grave.
+*   **Own steam.** The Steam Jetpack no longer needs Railcraft. If no mod adds steam, the backpack adds its own. The jetpack is always registered.
+*   **Tool swapping with its own keys.** The modifier for the mouse wheel is a key you can change, and there are optional Next and Previous Backpack Tool keys. You can also use only the keys, or turn the feature off. See [Controls](Controls).
+*   **A chat message when you die** tells you where the backpack, copter pack or jetpack went, with coordinates.
+*   **Config for everything.** The file is now one tree with a switch per system and 150 keys: abilities, hose, flying packs, crossbow, boots, display, keys, world and compatibility. Old keys move to their new place on the first start. See [Configuration](Configuration).
+*   **Placed backpack settings.** Explosion resistance and hardness of a placed backpack, and the size of the backpack tanks, are settings now.
 
--  Sneak + N (Or the hose switch button) to turn on/off.
+### Changed
 
-Added the clockwork crossbow (creative only, WIP). Uses arrows.
+*   **Flying costs.** A full tank of the copter pack or a full jetpack gives about one to two minutes. The copter pack takes 100 mB of fuel to start, and charges climbing, which was free before. The jetpack spends more steam, burns its fuel faster while thrusting, loses heat while thrusting and cools faster. Both are slower and have a lower ceiling, Y 90. The old values are in [Configuration](Configuration#flight-values-before-100).
+*   **Copter pack fuels** are a setting, `copterpack.fuels`.
+*   **The Copter Pack** is always registered and works only with BuildCraft. Its recipe accepts any planks, not only oak.
+*   **Pig and Chicken backpacks** wait a whole interval before the first oink or egg. Placing and picking up a Chicken backpack no longer lays an egg every time.
+*   **Dragon backpack.** It now gives real Strength II and Regeneration I, and renews its fire resistance before it ends.
+*   **Rainbow backpack.** It no longer slows you down between runs, and it no longer removes other Speed and Jump effects.
+*   **Hose.** It sucks only source blocks, and only when the whole bucket fits. It follows the same spawn protection and build checks as a bucket.
+*   **Mushroom stew.** There is one fluid id now. Tanks saved with the old name keep their stew. Milk, melon juice and mushroom stew from another mod are reused if they are already there.
+*   **Crafting a backpack into another type** keeps its contents and its fluids.
 
-Added a GUI overlay for all wearables to show Tank Information. 
+### Fixed
 
-Added an optional status effects GUI overlay. Enabled by default.
+Crashes and disconnects
 
-Added inflatable boats. They don't break on impact. Just that and look pretty for the moment.
+*   Drinking from the hose on a server disconnected you (#144, #109), and water healed only sometimes (#152).
+*   Invalid UUID crash with horses tamed in old versions (#99).
+*   Crash while joining a world or changing dimension (#121).
+*   Crash drawing the status effects of a potion that is not registered on the client (#108).
+*   Crash when equipping with the sneak key bound to a mouse button (#115).
+*   Crash when taking off a copter pack without data, with the jetpack boiler when no mod has steam, and with a backpack component of damage 0.
 
-Increased the Machete's damage value to reflect its cost. Also increased slightly its usefulness with wood. 
+Lost and duplicated items
 
-Slightly increased the Piston Boots' armor value.
+*   Two ways to duplicate items were closed: slots that kept stale items when a backpack reloaded, and a backpack window that stayed open after its item moved (#96). A placed backpack no longer duplicates its bucket slots when you pick it up.
+*   A backpack lost when placing was cancelled in a protected area (#86).
+*   A copter pack or jetpack could be moved with the number keys while its window was open.
+*   Hose: sucking a flowing block gave a full bucket and so made fluid from nothing.
+*   The worn backpack is now part of the drops, so grave and soulbound mods see it, and a death another mod cancels drops nothing (#117, #128).
+*   Placing the backpack at death finds spots on snow and grass, and works with negative coordinates.
+*   Tool swapping uses the item that is in the slot, and checks it again on the server (#56, #67, #78).
 
-Removed the Adventurer's suit. It will come back as a different armor set.
+Display
 
-The hose can now "milk" mooshrooms too and fill your backpack with mushroom stew, like it does with cows and milk.
+*   Fluid tanks in the window are drawn faster and no longer overflow the graphics stack (#41, #136, #110).
+*   The cape is hidden only while you wear a backpack (#89). A new setting hides the worn backpack when another mod draws it (#107).
+*   A holiday look with no texture falls back to the Standard backpack (#106).
+*   Block names and the mushroom stew name appear translated.
+*   The worn backpack, the hat and the textures are built once, not on every frame.
 
-Added abilities to the following backpacks:
+Abilities and gear
 
-- Iron Golem: Makes you inmune to fall damage while worn.
+*   Bat night vision no longer makes the sky flicker (#102). Pigman fire resistance ends when you take the backpack off, and renews before it ends (#105).
+*   The Sunflower and the other timed abilities no longer change the backpack every tick, so the server sends less.
+*   Piston Boots give the step height back when you take them off while sprinting.
+*   The machete shears with the real shears item, not a new one for every block.
+*   Sleeping bag: deploys over tall grass and snow, and only when you are near the backpack (#104).
+*   Placed backpack: stale items are cleared when it loads, and its drop no longer flies away.
 
-- Sunflower: If you are under the sun, will slowly feed you.
+Flying packs
 
-- Mooshroom: Makes mushroom soup in the same way the cow produces milk.
-
-- Spider: When wearing this backpack you'll be able to tame spiders and ride them. Simply right click a spider for this to happen.
-
-- Horse: Horses or donkeys you tamed and assigned a name with a Name Tag will follow you when you are wearing this backpack.
-
-- Rainbow backpack's ability will now stop the sound AND the buff if you remove it.
-
-Added more config options.
-
-Added more localization strings.
-
-Fixed several bugs:
-
-- Issues #37, #40, #36, #34, possibly #32, #31 and many more not reported at GitHub, including the on death placement, the weird dissapearances, the enchantment problems, the NBT erasing, the Bat backpack weird night vision problem, and some synchronization bugs with different clients. Hose issues have been resolved as well.
-
-Probably created more exciting, exotic, fun bugs.
-
-Removed Herobrine Backpack.
-### **Beta 0.7.5**
-
-Added CopterPack (Experimental, and only available when using Buildcraft):  
-
-* Rightclick it, load with either fuel or oil from Buildcraft, put it on your chest armor slot.
-* Shift+[Open Backpack Inventory] Key (Default 'B') to turn the CopterPack on/off 
-* [Open Backpack Inventory] Key (Default 'B') to switch between normal operation and hover mode once it's turned on.
-* Open to discussion/improvement.
-
-Fixes Issue #31 - Server crash when crafting hose.
-
-Fixes some other minor bugs.
-
-Creates other bugs.
-
-Electric Backpack has a new skin.
-
-
-### **Beta 0.7.4**
-
-Fixes server crash about "RenderPlayer" silliness.  
-New Ability for the Slime backpack: besides the current noise when sprinting, the Slime backpack now makes you all slippery. Also when at night in a Full Moon you'll move faster.  
-Fixed recipe colored wool usage.  
-Fixed crash when using Bibliocraft armor stands (might fix other things too).
-
-
-### **BETA 0.7.3**
-Fixed the hose dupe bug from 0.7.2. 
-Made the Rainbow backpack 85% less annoying.  
-Fixed a couple recipe derps.  
-Started integration with Baubles. You can now wear the backpack in the amulet slot. Abilities will work, but the GUI wont.  
-
-
-### **BETA 0.7.2 THE MERRY CHRISTMAS UPDATE**
-
-Closed Issue #19 - Fixed the bucket exchange in the Gui.  
-Closed Issue #10 - Backpacks will place on death up to 12 blocks away and 7 blocks below or above the point where you die.  
-Fixed a big number of other bugs.  
-Added a Christmas surprise. And other surprises in the future part of the surprising secret surprise feature. Surprise.  
-The network code has been rewritten from the ground up so backpacks should behave better in servers.  
-Should Fix:  
-Issue #21 - Syncrhonization of tool cycling, death placement, hose switching has been rewritten. Testing in servers is required.  
-Issue #18 - The particles should be visible for all the clients.  
-All recipes (for the craftable backpacks) now show in NEI. Should show in other mods that show recipes.  
-All relevant recipes now use the Ore Dictionary.  
-Added sound to the backpack placement.  
-New GUI:  
-* Crafting GUI deprecated, a crafting matrix is now located in the regular GUI.  
-* Smart GUI: shift clicking will attempt to place the items in their respective slots.
-* Updates whenever the inventory changes, no more derping when grabbing stuff from NEI or the floor.
-* MOAR SLOTS : 39 slots for items.
-* No more Backpack-ception: Backpacks can't go inside other backpacks or inside themselves. 
-New backpack model. New textures for all backpacks. 
-Added 9 new backpacks:  
-* Overworld, Villager, Iron Golem, Squid, Silverfish, Horse, Carrot, Bat and Sunflower 
-
-Villager backpacks can be bought from Priest and Librarian villagers.
-
-Iron Golem backpacks can be found in some village chests.  
-Added config option to add Pigman backpacks to desert temple chests.  
-Added config option to add a Standard Backpack to the bonus chest.  
-Fixed a bunch of localization strings.  
-Added Italian Localization, courtesy of FreddyHair.  
-Added Extended compatibility for Tinker's Construct and Thermal Expansion. Added more tools to the tool slots: Flint&Steel, Shears, FishingRod.  
-Fixed the cow again, for the millionth time.  
-
-### **0.7-beta:**
-Increased backpack item slots to 16.  
-Changed the GUIs a bit.  
-The creeper backpack now only activates when near another player, the cooldown is every 2 minutes.  
-The bookshelf backpack now works properly when placed 2 blocks away from an enchanting table. If you see the particles, then it's right.  
-Fixed a number of bugs: The cow backpack not eating the wheat properly, sync problem with filling tanks with the hose, milk not clearing potion effects when drank from the hose, tool slots not accepting the TConstruct mattock and other tools.  
-Added russian localization, courtesy of NightKosh.  
-A few under-the-hood optimizations here and there.  
-The chicken and pig backpacks now activate for the first time after only 5 seconds. Should help youtubers show them off in a friendlier way.  
-Cow backpack now fills left tank first and then right tank.  
+*   The ceiling above Y 200 no longer gives full lift again.
+*   The jetpack boiler cools to the temperature of the biome, not to zero.
+*   The jetpack and copter pack send less data to the server and draw their smoke on each client.
